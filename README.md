@@ -1,5 +1,7 @@
 # Olympics-Game-Data-Analysis
 
+> **Note:** This is an older learning project and is no longer maintained. The repository is archived (read-only).
+
 *A comprehensive exploratory data analysis of Olympic Games data, featuring various visualizations and statistical insights into athlete performance, participation trends, and demographic distributions*.
 
 ---
